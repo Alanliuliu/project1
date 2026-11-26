@@ -49,7 +49,7 @@ project1/
 
 ## 环境与依赖
 
-- Python 3.9 及以上（本机实测 3.12）
+- Python 3.9 及以上（开发环境 3.12；3.8 环境也能跑通 `check.py`）
 - `numpy >= 1.24`、`Pillow >= 9.2`（`imageio` 只有 `lecture-demos/` 的课堂示例会用到）
 - 纯 CPU，不需要 GPU、PyTorch、OpenCLIP，也不需要联网
 
