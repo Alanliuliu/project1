@@ -106,7 +106,4 @@ python run.py --images path/to/a.jpg path/to/b.png --output my_tokens.npz
 `visual.proj` 已经是 `[in,out]`，不再转置；patch 投影没有 bias；
 每个 block 只有两条残差、没有 LayerScale；LayerNorm 的 `eps=1e-5`，激活用精确 erf GELU。
 
-## 实验报告
 
-完整的方法、代码说明、逐阶段误差与问题记录见
-[`docs/实验报告_成荣涛_2025681117.pdf`](docs/实验报告_成荣涛_2025681117.pdf)。
